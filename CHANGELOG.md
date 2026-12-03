@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.3.1](https://github.com/xnilsit/robot-ptr/compare/0.3.0...0.3.1) (2026-12-03)
+
+
+### Features
+
+* **deps:** update module github.com/hetznercloud/hcloud-go/v2 (v2.53.0 ➔ v2.54.0) ([1454b01](https://github.com/xnilsit/robot-ptr/commit/1454b0126404abf1efbc49d8ba01bf1ee4fce7d0))
+
+
+### Continuous Integration
+
+* **github-action:** update action docker/github-builder (v1.20.0 ➔ v1.21.0) ([731bd4e](https://github.com/xnilsit/robot-ptr/commit/731bd4e686974dd8007c7074fe0e8cd5b4dcc417))
+* **github-action:** update action jdx/mise-action (v5.3.0 ➔ v5.4.0) ([cd0528b](https://github.com/xnilsit/robot-ptr/commit/cd0528b14563bec794b0a8ff15afee203518c865))
+* **github-action:** update action jdx/mise-action (v5.4.0 ➔ v5.5.0) ([417a8c7](https://github.com/xnilsit/robot-ptr/commit/417a8c7a395a7bf42ef7f46975ccea811cc1d992))
+
 ## [0.3.0](https://github.com/xnilsit/robot-ptr/compare/0.2.2...0.3.0) (2026-11-27)
 
 
