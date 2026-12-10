@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.3.2](https://github.com/xnilsit/robot-ptr/compare/0.3.1...0.3.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo (v0.37.3 ➔ v0.37.4) ([62bb0fa](https://github.com/xnilsit/robot-ptr/commit/62bb0faf50ef66ca53af9ac661b3da1c1248cafd))
+* **mise:** update tool go (1.27.4 ➔ 1.27.5) ([c2b10ce](https://github.com/xnilsit/robot-ptr/commit/c2b10ce54d0b4a0df26369b0c5080911036b465e))
+
+
+### Continuous Integration
+
+* **github-action:** update action googleapis/release-please-action (v5.0.0 ➔ v5.0.1) ([#51](https://github.com/xnilsit/robot-ptr/issues/51)) ([3e7ddcb](https://github.com/xnilsit/robot-ptr/commit/3e7ddcbc53ab3b339a19fb97abc7fb490e4a0be7))
+* **github-action:** update action googleapis/release-please-action (v5.0.1 ➔ v5.0.2) ([438748a](https://github.com/xnilsit/robot-ptr/commit/438748a33f98848b8b9e10698ffc5c30ee3f8389))
+* **github-action:** update action jdx/mise-action (v5.5.0 ➔ v5.6.0) ([#49](https://github.com/xnilsit/robot-ptr/issues/49)) ([18f10c4](https://github.com/xnilsit/robot-ptr/commit/18f10c42bf828fab92d6dd814657e1a6bfa71163))
+
+
+### Miscellaneous Chores
+
+* **mise:** update tool golangci-lint (2.15.0 ➔ 2.16.0) ([cba60e9](https://github.com/xnilsit/robot-ptr/commit/cba60e94c93869490d71c0c42e3a832f3f30a4f6))
+* **mise:** update tool helm (4.3.2 ➔ 4.3.3) ([#48](https://github.com/xnilsit/robot-ptr/issues/48)) ([d998ef1](https://github.com/xnilsit/robot-ptr/commit/d998ef173aa06090c062627bcaf80c4012aebb78))
+
 ## [0.3.1](https://github.com/xnilsit/robot-ptr/compare/0.3.0...0.3.1) (2026-12-03)
 
 
