@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.0](https://github.com/xnilsit/robot-ptr/compare/0.3.2...0.4.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** Update module golang.org/x/net (v0.63.0 ➔ v0.64.0) [SECURITY] ([#56](https://github.com/xnilsit/robot-ptr/issues/56))
+
+### Features
+
+* **deps:** Update module golang.org/x/net (v0.63.0 ➔ v0.64.0) [SECURITY] ([#56](https://github.com/xnilsit/robot-ptr/issues/56)) ([f828e9c](https://github.com/xnilsit/robot-ptr/commit/f828e9c0a813d37da97ca7acc3753bb55ec686d4))
+
 ## [0.3.2](https://github.com/xnilsit/robot-ptr/compare/0.3.1...0.3.2) (2026-12-10)
 
 
