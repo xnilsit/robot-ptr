@@ -1,5 +1,31 @@
 # Changelog
 
+## [0.4.1](https://github.com/xnilsit/robot-ptr/compare/0.4.0...0.4.1) (2026-12-26)
+
+
+### Features
+
+* **container:** update image common (5.3.0 ➔ 5.4.0) ([d8d8b3c](https://github.com/xnilsit/robot-ptr/commit/d8d8b3cbb562a4512d669e019a581237d21d9bab))
+
+
+### Continuous Integration
+
+* **github-action:** update action actions/create-github-app-token (v3.4.0 ➔ v3.5.0) ([6e8b904](https://github.com/xnilsit/robot-ptr/commit/6e8b904d42ad0c926abf5c11a83b83ed58f0c28c))
+* **github-action:** update action docker/github-builder (v1.21.0 ➔ v1.22.0) ([f130d0c](https://github.com/xnilsit/robot-ptr/commit/f130d0c2fc76fff303626d850d44f110d94e545a))
+* **github-action:** update action googleapis/release-please-action (v5.0.2 ➔ v5.0.3) ([0def16e](https://github.com/xnilsit/robot-ptr/commit/0def16ecdad9d416f97fd03343123c350b653843))
+* **github-action:** update action googleapis/release-please-action (v5.0.3 ➔ v5.0.4) ([196a19b](https://github.com/xnilsit/robot-ptr/commit/196a19bcd4c57668cdf123b8be98e46037b957d6))
+* **github-action:** update action jdx/mise-action (v5.6.0 ➔ v5.6.1) ([a2cf4c3](https://github.com/xnilsit/robot-ptr/commit/a2cf4c31a073b9224642e0be1869ec7737e2e82b))
+* **github-action:** update action jdx/mise-action (v5.6.1 ➔ v5.6.2) ([ca243af](https://github.com/xnilsit/robot-ptr/commit/ca243afd178259debef9ab58fd0f485cfa4090aa))
+* **github-action:** update action jdx/mise-action (v5.6.2 ➔ v5.7.0) ([e16f8ff](https://github.com/xnilsit/robot-ptr/commit/e16f8ff13b97b475daa2e9ac978e0fe495389cb7))
+
+
+### Miscellaneous Chores
+
+* **mise:** update tool cosign (3.1.6 ➔ 3.1.7) ([295226b](https://github.com/xnilsit/robot-ptr/commit/295226bfc333f001172d049f2895e96953cff0a2))
+* **mise:** update tool go:golang.org/x/vuln/cmd/govulncheck (1.10.0 ➔ v1.11.0) ([c2f8483](https://github.com/xnilsit/robot-ptr/commit/c2f8483545fbe1a04f8e14c7b6782e3c9341cdc8))
+* **mise:** update tool yq (4.54.3 ➔ 4.55.1) ([63714c8](https://github.com/xnilsit/robot-ptr/commit/63714c8fd27124e0ef7e7a8ded54a32a7e332af1))
+* **renovate:** raise updates without release timestamps ([11b2590](https://github.com/xnilsit/robot-ptr/commit/11b2590ba701c7447a928d763d6697ca7ff9abed))
+
 ## [0.4.0](https://github.com/xnilsit/robot-ptr/compare/0.3.2...0.4.0) (2026-12-11)
 
 
